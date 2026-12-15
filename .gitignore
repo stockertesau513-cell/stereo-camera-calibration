@@ -1,0 +1,26 @@
+# Build files
+/build-linux/
+/build/
+
+# Dataset
+/data/
+
+# Source backups
+/*_ok.cpp
+
+# Generated images
+/detected/
+/*.jpg
+/*.png
+
+# Generated experiment files
+/*.yaml
+/*.csv
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Temporary files
+*.swp
+*~

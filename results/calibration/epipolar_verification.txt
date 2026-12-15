@@ -1,0 +1,39 @@
+Pair 01: OK
+Pair 02: OK
+Pair 03: OK
+Pair 04: OK
+Pair 05: Order corrected
+Pair 06: OK
+Pair 07: OK
+Pair 08: OK
+Pair 09: OK
+Pair 11: OK
+Pair 12: OK
+Pair 13: OK
+Pair 14: OK
+
+===== Matrix Verification =====
+Essential matrix error: 0.000000000
+Fundamental matrix error: 0.000000000
+E singular values: [3.315981201610146, 3.315981201610145, 5.430564052984841e-20]
+F singular values: [1.007679018852859, 0.007677589207851281, 1.764403742681111e-24]
+
+===== Epipolar Verification =====
+Pair 01: 0.066904369 px
+Pair 02: 0.101267038 px
+Pair 03: 0.159050163 px
+Pair 04: 0.083430709 px
+Pair 05: 0.177442230 px
+Pair 06: 0.095841339 px
+Pair 07: 0.071949312 px
+Pair 08: 0.179673814 px
+Pair 09: 0.052883976 px
+Pair 11: 0.063769600 px
+Pair 12: 0.104603919 px
+Pair 13: 0.133131264 px
+Pair 14: 0.069872227 px
+
+===== Verification Summary =====
+Corresponding points: 702
+Sampson RMS: 0.112841227 px
+Max Sampson error: 0.750105625 px
